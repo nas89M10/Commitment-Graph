@@ -6,7 +6,6 @@ A multi-agent AI system that turns meeting transcripts, minutes and documents in
 
 **Live demo:** https://commitment-graph-blush.vercel.app/
 
-![Home page] ![alt text](1-home-1.png)
 
 ## Contents
 [Problem](#problem) · [Features](#features) · [Use cases](#use-cases)  · [How it works](#how-it-works) · [Model](#model) · [Deploy](#deploy-to-vercel) · [API](#api) · [Testing](#testing-and-evaluation) · [Limitations](#limitations)
